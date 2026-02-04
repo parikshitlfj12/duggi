@@ -526,7 +526,7 @@ export default function Home() {
                     type="button"
                     onMouseEnter={moveNoButton}
                     onClick={moveNoButton}
-                    className="min-h-[48px] rounded-full border border-rose-300 bg-white/95 px-10 py-4 text-lg font-semibold text-rose-700 shadow-lg transition hover:bg-rose-50 active:scale-100 sm:px-12 sm:text-xl"
+                    className="min-h-[32px] rounded-full border border-rose-300 bg-white/95 px-4 py-1.5 text-sm font-semibold text-rose-700 shadow-lg transition hover:bg-rose-50 active:scale-100 sm:px-6 sm:text-base"
                   >
                     No
                   </button>
@@ -535,7 +535,7 @@ export default function Home() {
                     type="button"
                     aria-hidden
                     tabIndex={-1}
-                    className="min-h-[48px] rounded-full border border-rose-300 bg-white/95 px-10 py-4 text-lg font-semibold text-rose-700 opacity-0 pointer-events-none select-none shadow-lg sm:px-12 sm:text-xl"
+                    className="min-h-[32px] rounded-full border border-rose-300 bg-white/95 px-4 py-1.5 text-sm font-semibold text-rose-700 opacity-0 pointer-events-none select-none shadow-lg sm:px-6 sm:text-base"
                   >
                     No
                   </button>
@@ -546,7 +546,7 @@ export default function Home() {
               <motion.button
                 ref={noButtonRef}
                 type="button"
-                className="no-runaway-btn fixed z-20 min-h-[48px] rounded-full border border-rose-300 bg-white/90 px-10 py-4 text-lg font-semibold text-rose-700 shadow hover:bg-rose-100 sm:px-12 sm:text-xl"
+                className="no-runaway-btn fixed z-20 min-h-[32px] rounded-full border border-rose-300 bg-white/90 px-4 py-1.5 text-sm font-semibold text-rose-700 shadow hover:bg-rose-100 sm:px-6 sm:text-base"
                 style={{
                   transform: "translate(-50%, -50%)",
                 }}
@@ -559,7 +559,7 @@ export default function Home() {
                     ? { duration: 0 }
                     : {
                         type: "tween",
-                        duration: 3,
+                        duration: 1,
                         ease: "easeInOut",
                       }
                 }
